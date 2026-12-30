@@ -13,6 +13,8 @@
 
 ---
 
+<img width="1844" height="716" alt="Screenshot 2026-12-30 111107" src="https://github.com/user-attachments/assets/8ac9639a-5b0d-4f76-8849-358fe5b5866f" />
+
 ## 💡 The Idea
 
 Writing a good article takes more than one step: you **plan**, you **write**, then you **edit**.
