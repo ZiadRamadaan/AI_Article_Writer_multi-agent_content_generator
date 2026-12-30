@@ -14,7 +14,6 @@
 ---
 
 <img width="1844" height="716" alt="Screenshot 2026-12-30 111107" src="https://github.com/user-attachments/assets/8ac9639a-5b0d-4f76-8849-358fe5b5866f" />
-<img width="727" height="855" alt="Screenshot 2026-12-30 111217" src="https://github.com/user-attachments/assets/baf11143-49a1-4cb7-ab2d-f8a7b09433cd" />
 
 ## 💡 The Idea
 
