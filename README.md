@@ -102,12 +102,6 @@ article-writer/
 - Always review an article before publishing it.
 - Free API usage has rate limits.
 
-## 🛣️ Roadmap
-
-- [ ] Web search tool with cited sources
-- [ ] Live progress for each agent
-- [ ] Single-agent vs. multi-agent quality comparison
-
 ---
 
 <div align="center">
